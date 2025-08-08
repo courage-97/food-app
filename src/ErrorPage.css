@@ -1,0 +1,38 @@
+.error-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 2rem;
+}
+
+.error-container h1 {
+    font-size: 6rem;
+    margin: 0;
+    color: #ff4c60;
+}
+
+.error-container p {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.home-link {
+    margin-top: 1rem;
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #ff4c60;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.home-link:hover {
+    background-color: #ff2e46;
+}
